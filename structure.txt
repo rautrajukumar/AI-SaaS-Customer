@@ -1,0 +1,74 @@
+.
+├── apps
+│   ├── embed
+│   ├── web
+│   │   ├── app
+│   │   │   ├── (auth)
+│   │   │   │   ├── org-selection
+│   │   │   │   ├── sign-in
+│   │   │   │   └── sign-up
+│   │   │   ├── (dashboard)
+│   │   │   │   └── dashboard
+│   │   │   ├── api
+│   │   │   │   └── debug-token
+│   │   │   └── fonts
+│   │   ├── components
+│   │   │   ├── layout
+│   │   │   ├── providers
+│   │   │   └── ui
+│   │   ├── lib
+│   │   ├── modules
+│   │   │   ├── auth
+│   │   │   │   └── ui
+│   │   │   ├── billing
+│   │   │   │   └── ui
+│   │   │   ├── customization
+│   │   │   │   └── ui
+│   │   │   ├── dashboard
+│   │   │   │   └── ui
+│   │   │   ├── files
+│   │   │   │   └── ui
+│   │   │   ├── integrations
+│   │   │   │   └── ui
+│   │   │   └── plugins
+│   │   │       ├── hooks
+│   │   │       └── ui
+│   │   └── public
+│   └── widget
+│       ├── app
+│       │   └── fonts
+│       ├── components
+│       │   └── providers
+│       ├── convex
+│       │   └── _generated
+│       ├── hooks
+│       ├── lib
+│       ├── modules
+│       │   └── widget
+│       │       ├── atoms
+│       │       ├── hooks
+│       │       └── ui
+│       └── public
+├── convex
+├── packages
+│   ├── backend
+│   │   └── convex
+│   │       ├── _generated
+│   │       │   └── ai
+│   │       ├── lib
+│   │       ├── private
+│   │       ├── public
+│   │       └── system
+│   │           └── ai
+│   ├── eslint-config
+│   ├── typescript-config
+│   └── ui
+│       └── src
+│           ├── components
+│           │   └── ai
+│           ├── hooks
+│           ├── lib
+│           └── styles
+└── scripts
+
+72 directories

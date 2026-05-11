@@ -1,6 +1,11 @@
 {
   "extends": "@repo/typescript-config/nextjs.json",
   "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./*"],
+      "@workspace/backend/*": ["../../packages/backend/convex/*"]
+    },
     "plugins": [
       {
         "name": "next"

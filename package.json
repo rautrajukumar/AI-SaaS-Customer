@@ -11,10 +11,19 @@
   "devDependencies": {
     "prettier": "^3.7.4",
     "turbo": "^2.9.5",
-    "typescript": "5.9.2"
+    "typescript": "5.9.2",
+    "convex": "^1.36.1"
   },
   "packageManager": "pnpm@9.0.0",
   "engines": {
     "node": ">=18"
+  },
+  "dependencies": {
+    "import-in-the-middle": "^3.0.1",
+    "require-in-the-middle": "^8.0.1"
+  },
+  "pnpm": {
+    "overrides": {
+    }
   }
 }
