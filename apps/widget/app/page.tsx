@@ -12,9 +12,12 @@ interface Props {
 
 const Page = ({ searchParams }: Props) => {
   const { organizationId } = use(searchParams);
+  
+  // Fallback for direct access during development
+  const finalOrgId = organizationId || "org_31QtvqJKwhtvop04esLJMkmFouB";
 
   return (
-    <WidgetView organizationId={organizationId} />
+    <WidgetView organizationId={finalOrgId} />
   );
 };
 

@@ -10,8 +10,13 @@
 
 import type * as ai from "../ai.js";
 import type * as analytics from "../analytics.js";
+import type * as checkEnv from "../checkEnv.js";
 import type * as constants from "../constants.js";
 import type * as conversations from "../conversations.js";
+import type * as debug from "../debug.js";
+import type * as debugAI from "../debugAI.js";
+import type * as debugDB from "../debugDB.js";
+import type * as debugFlow from "../debugFlow.js";
 import type * as http from "../http.js";
 import type * as lib_extractTextContent from "../lib/extractTextContent.js";
 import type * as lib_secrets from "../lib/secrets.js";
@@ -57,8 +62,13 @@ import type {
 declare const fullApi: ApiFromModules<{
   ai: typeof ai;
   analytics: typeof analytics;
+  checkEnv: typeof checkEnv;
   constants: typeof constants;
   conversations: typeof conversations;
+  debug: typeof debug;
+  debugAI: typeof debugAI;
+  debugDB: typeof debugDB;
+  debugFlow: typeof debugFlow;
   http: typeof http;
   "lib/extractTextContent": typeof lib_extractTextContent;
   "lib/secrets": typeof lib_secrets;
